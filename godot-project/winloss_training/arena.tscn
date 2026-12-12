@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://system/main.tscn" id="ring"]
+[ext_resource type="Script" path="res://winloss_training/match_start.gd" id="starts"]
+[ext_resource type="Script" path="res://winloss_training/outcome_reward.gd" id="blue"]
+[ext_resource type="Script" path="res://winloss_training/scripted_red.gd" id="red"]
+
+[node name="Main" instance=ExtResource("ring")]
+
+[node name="SimulationManager" parent="." node_paths=PackedStringArray("agents")]
+script = ExtResource("starts")
+agents = [NodePath("../BlueAgent")]
+
+[node name="BlueAgent" parent="."]
+script = ExtResource("blue")
+
+[node name="RedAgent" parent="." node_paths=PackedStringArray("controller", "target_robot")]
+script = ExtResource("red")
+controller = NodePath("../RedController")
+target_robot = NodePath("../Robots/BlueRobot")
+
+[node name="CanvasLayer" parent="."]
+visible = false

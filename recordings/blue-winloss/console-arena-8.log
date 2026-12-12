@@ -1,0 +1,25 @@
+
+Opening ring at 8x, seed 209, watch=False
+No game binary has been provided, please press PLAY in the Godot editor
+waiting for remote GODOT connection on port 51449
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+getting command line arguments
+res://winloss_training/arena.tscn
+--port=51449
+--env_seed=209
+--speedup=8.0
+{ "res://winloss_training/arena.tscn": "", "port": "51449", "env_seed": "209", "speedup": "8.0" }
+{ "res://winloss_training/arena.tscn": "", "port": "51449", "env_seed": "209", "speedup": "8.0" }
+{ "res://winloss_training/arena.tscn": "", "port": "51449", "env_seed": "209", "speedup": "8.0" }
+physics ticks 480 8.0 8.0 40.0
+Waiting for one second to allow server to start
+trying to connect to server
+performing handshake
+connection established
+handshake complete
+action space [{'left_wheel': {'size': 3, 'action_type': 'discrete'}, 'right_wheel': {'size': 3, 'action_type': 'discrete'}, 'red_mode': {'size': 3, 'action_type': 'discrete'}}]
+observation space [{'obs': {'size': [21], 'space': 'box'}, 'obs_scale': {'size': [21], 'space': 'box'}, 'red_target': {'size': [2], 'space': 'box'}}]
+resetting all agents
+close message sent
+received close message, closing game

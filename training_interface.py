@@ -37,7 +37,7 @@ from flatten_multidiscrete import FlattenMultiDiscrete
 
 # Godot plugin related imports
 from godot_rl.core.utils import can_import
-from godot_rl.wrappers.onnx.stable_baselines_export import export_model_as_onnx
+from godot_rl.wrappers.onnx.stable_baselines_export import export_ppo_model_as_onnx as export_model_as_onnx
 from godot_rl.wrappers.stable_baselines_wrapper import StableBaselinesGodotEnv
 
 # To download the env source and binary:

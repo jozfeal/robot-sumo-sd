@@ -1,0 +1,19 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://system/main.tscn" id="ring"]
+[ext_resource type="Script" path="res://winloss_selfplay/match_start.gd" id="starts"]
+[ext_resource type="Script" path="res://winloss_selfplay/agent.gd" id="agent"]
+
+[node name="Main" instance=ExtResource("ring")]
+
+[node name="SimulationManager" parent="."]
+script = ExtResource("starts")
+
+[node name="BlueAgent" parent="."]
+script = ExtResource("agent")
+
+[node name="RedAgent" parent="."]
+script = ExtResource("agent")
+
+[node name="CanvasLayer" parent="."]
+visible = false

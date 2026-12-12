@@ -1,0 +1,6 @@
+numpy==1.26.4
+godot-rl==0.8.1
+stable-baselines3==2.7.1
+sb3-contrib==2.7.1
+gymnasium==0.29.1
+pettingzoo==1.24.3

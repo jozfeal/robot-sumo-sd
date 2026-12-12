@@ -1,0 +1,10 @@
+{
+  "model": "/home1/akofoabayomi2022/sumo-runs/recordings/blue-winloss/blue_latest.zip",
+  "rounds": 20,
+  "envs": 1,
+  "speedup": 4.0,
+  "seed": 202,
+  "stochastic": false,
+  "learning": false,
+  "sha256": "20aad8e206b1876e2fdeb8ea66bc1926770c6776fb18cc087d5bc62fb7507c19"
+}

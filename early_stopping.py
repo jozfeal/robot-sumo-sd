@@ -32,9 +32,12 @@ class EarlyStopping(BaseCallback):
         self.check_freq = check_freq
         self.min_episodes = min_episodes
 
-        self.best_reward = -float("-inf")  # Best mean reward for far
+        self.best_reward = float("-inf")  # Best mean reward for far
         self.best_step = 0                 # Timestep where the best reward happend
         self.last_check = 0                # Timestep of the last check
+
+    def get_episodes(self):
+        return self.model.ep_info_buffer
 
     def _on_step(self):
         """
@@ -50,7 +53,7 @@ class EarlyStopping(BaseCallback):
         self.last_check = self.num_timesteps
 
         # Wait until the minimum number of episodes is reached
-        episodes = self.model.ep_info_buffer
+        episodes = self.get_episodes()
         if len(episodes) < self.min_episodes:
             return True
 
